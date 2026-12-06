@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms infinite_dimension_manifold_reentrancy_blocked
+#print axioms infinite_dimension_manifold_underpaid_rejected
+#print axioms infinite_dimension_manifold_zero_owner_rejected
+#print axioms infinite_dimension_manifold_mint_preserves_cap
+#print axioms infinite_dimension_manifold_mint_conserves_supply_diff
+end LeanVerify
